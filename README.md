@@ -125,7 +125,7 @@ Diuji di Chrome headless (Chrome for Testing 159) dengan Playwright, 26 Nov 2026
 npm test
 ```
 
-Tes deterministik (`tests/format-data.test.mjs`, test runner bawaan Node, tanpa dependensi): format rupiah/persen/tanggal Indonesia termasuk kasus tepi (nol, negatif, bukan angka, pembagi nol), serta invarian data contoh — total anggaran sama dengan penghasilan, pembagian tepat 50/30/20, dan agregasi pengeluaran per kategori/grup yang saling konsisten.
+Tes deterministik (test runner bawaan Node, tanpa dependensi): `tests/format-data.test.mjs` — format rupiah/persen/tanggal Indonesia termasuk kasus tepi (nol, negatif, bukan angka, pembagi nol), serta invarian data contoh (total anggaran sama dengan penghasilan, pembagian tepat 50/30/20, agregasi pengeluaran per kategori/grup yang saling konsisten); `tests/charts.test.mjs` — skala dan warna melewati-anggaran grafik batang, donat termasuk total nol, dan escape HTML pada label grafik.
 
 ## Lisensi
 
