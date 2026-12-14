@@ -119,6 +119,14 @@ Diuji di Chrome headless (Chrome for Testing 159) dengan Playwright, 26 Nov 2026
 - 4 screenshot terverifikasi sebagai render asli kode situs (1280×800 ×3 dan
   390×844 ×1, masing-masing di bawah 256 KiB) dan diperiksa secara visual.
 
+## Tes unit
+
+```sh
+npm test
+```
+
+Tes deterministik (`tests/format-data.test.mjs`, test runner bawaan Node, tanpa dependensi): format rupiah/persen/tanggal Indonesia termasuk kasus tepi (nol, negatif, bukan angka, pembagi nol), serta invarian data contoh — total anggaran sama dengan penghasilan, pembagian tepat 50/30/20, dan agregasi pengeluaran per kategori/grup yang saling konsisten.
+
 ## Lisensi
 
 MIT — lihat `LICENSE`.
